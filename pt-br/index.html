@@ -7,7 +7,8 @@
 <title>Alice e Bob em: uma aventura quântica</title>
 <meta name="description" content="A hora da história acaba de ficar um pouco mais quântica! Este livro ilustrado dá vida à magia do teorema de Bell para futuros cientistas.">
 <link rel="icon" type="image/svg+xml" href="../assets/art/rocket.svg">
-<link rel="stylesheet" href="../assets/style.css?v=03868917">
+<link rel="stylesheet" href="../assets/leaflet/leaflet.css">
+<link rel="stylesheet" href="../assets/style.css?v=e8dfeb58">
 </head>
 <body>
 
@@ -87,7 +88,7 @@
     <div class="box">
       <h2>Bibliotecas públicas e centros culturais onde você encontra o livro em português</h2>
       <!-- LIBRARIES. To add one, copy a <li>...</li> line and change the name and the two coordinates (latitude, longitude: right-click the place on openstreetmap.org and choose "Show address" to see them; they appear three times). To add a city, copy a whole <div>...</div> block. -->
-      <p class="hint">Clique em um nome para ver o local no mapa.</p>
+      <p class="hint">Clique em um nome para encontrá-lo no mapa.</p>
       <div class="places">
         <div>
           <h3>São Paulo (SP)</h3>
@@ -117,10 +118,8 @@
           </div>
         </div>
       </div>
-      <div class="map" hidden>
-        <iframe title="Mapa"></iframe>
-        <a class="bigger" target="_blank" rel="noopener">Abrir no OpenStreetMap ↗</a>
-      </div>
+      <div class="map" role="region" aria-label="Mapa das bibliotecas"></div>
+      <button class="show-all" type="button">Mostrar todas</button>
       <img class="dino" src="../assets/art/dino.svg" alt="">
     </div>
   </section>
@@ -131,6 +130,7 @@
 </footer>
 
 <script src="../assets/reader.js?v=e8afd42f"></script>
-<script src="../assets/places.js?v=1a36d77b"></script>
+<script src="../assets/leaflet/leaflet.js"></script>
+<script src="../assets/places.js?v=5e669667"></script>
 </body>
 </html>
