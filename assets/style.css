@@ -131,8 +131,8 @@ section.wrap { margin-top: 88px; }
 .pin span { display: block; width: 22px; height: 22px; margin: 1px 2px; border: 2px solid #fff; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--red); box-shadow: 0 1px 4px rgba(0, 0, 0, .45); }
 .show-all { margin-top: 10px; padding: 6px 14px; border: 2px solid var(--ink); border-radius: 999px; background: none; color: var(--ink); font: 700 .95rem/1.2 var(--sans); cursor: pointer; }
 .show-all:hover { background: var(--ink); color: #fff; }
-.dino { position: absolute; top: 20px; right: 30px; width: 96px; }   /* next to the heading */
-.libraries h2 { padding-right: 120px; }
+.dino { width: 150px; margin: -34px 10px 0 auto; }   /* below the map, level with the button; never on top of the map */
+.show-all[hidden] + .dino { margin-top: 12px; }
 
 footer { padding: 28px 20px 48px; text-align: center; font-size: 1rem; }
 footer p { max-width: 640px; margin: 0 auto; text-shadow: 0 0 8px var(--night), 0 0 4px var(--night); }
@@ -151,8 +151,7 @@ footer a { text-underline-offset: 3px; }
   .authors img { width: 190px; margin: 0 auto; }
   section.wrap { margin-top: 60px; }
   .places { grid-template-columns: 1fr; }
-  .dino { top: 14px; right: 14px; width: 66px; }
-  .libraries h2 { padding-right: 70px; }
+  .dino, .show-all[hidden] + .dino { width: 120px; margin: 16px auto 0; }
 }
 @media (max-width: 400px) { .flags { padding: 14px 12px; } .flags ul { gap: 8px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
