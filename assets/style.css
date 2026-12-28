@@ -12,7 +12,6 @@
   --paper: rgba(238, 243, 248, .93);
   --red: #d9261a;          /* red button */
   --yellow: #f9b233;       /* yellow button */
-  --window: #ef2f21;       /* red ring of the rocket window */
   --sans: "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   --display: "Dela Gothic One", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Arial Black", sans-serif;
 }
@@ -60,7 +59,7 @@ h1 .big + .small { margin-top: .22em; }
 /* ---------- boxes ---------- */
 main { position: relative; padding-bottom: 60px; }
 .wrap { position: relative; max-width: 1160px; margin: 0 auto; padding: 0 20px; }
-.box { position: relative; background: var(--paper); color: var(--ink); padding: 32px 36px; border: 4px solid var(--window); border-radius: 22px; }
+.box { position: relative; background: var(--paper); color: var(--ink); padding: 32px 36px; border-radius: 22px; }
 .authors img { border-radius: 10px; }
 h2 { font: 400 1.45rem/1.3 var(--display); text-wrap: balance; }
 .intro { max-width: 780px; margin: 0 auto; font-size: 1.25rem; }
@@ -82,7 +81,7 @@ section.wrap { margin-top: 88px; }
 .button.soon { background: none; color: #4a5560; box-shadow: inset 0 0 0 2px #8b98a5; cursor: default; filter: none; }
 
 /* ---------- book reader ---------- */
-.reader { margin-top: 22px; background: #0c2538; border: 4px solid var(--window); border-radius: 22px; overflow: hidden; }
+.reader { margin-top: 22px; background: #0c2538; border-radius: 22px; overflow: hidden; }
 .stage { position: relative; aspect-ratio: 2 / 1; overflow: hidden; cursor: pointer; touch-action: pan-y pinch-zoom; user-select: none; }
 .leaf { position: absolute; inset: 0; margin: auto; overflow: hidden; }
 .leaf img { width: 100%; height: 100%; object-fit: contain; }
@@ -98,7 +97,7 @@ section.wrap { margin-top: 88px; }
 .icon.plain { background: var(--deep); }
 .reader:fullscreen { margin: 0; border: 0; border-radius: 0; display: flex; flex-direction: column; background: var(--night); }
 .reader:fullscreen .stage { flex: 1; min-height: 0; aspect-ratio: auto; }
-.coming { margin-top: 22px; background: #0c2538; border: 4px solid var(--window); border-radius: 22px; padding: 48px 24px; text-align: center; font-size: 1.2rem; }
+.coming { margin-top: 22px; background: #0c2538; border-radius: 22px; padding: 48px 24px; text-align: center; font-size: 1.2rem; }
 .coming img { width: 170px; margin: 0 auto 18px; }
 
 /* ---------- buying and libraries ---------- */
@@ -106,10 +105,19 @@ section.wrap { margin-top: 88px; }
 .places { display: grid; grid-template-columns: 3fr 2fr; gap: 28px 48px; margin-top: 22px; }
 .places h3 { font-size: 1.125rem; font-weight: 700; padding-bottom: 6px; border-bottom: 3px solid var(--star); }
 .places ul { padding: 0; list-style: none; }
-.places li { padding: 7px 0; border-bottom: 1px solid rgba(35, 31, 32, .14); line-height: 1.4; }
+.places li { overflow-wrap: anywhere; padding: 7px 0; border-bottom: 1px solid rgba(35, 31, 32, .14); line-height: 1.4; }
 .places li:last-child { border-bottom: 0; }
 .places .stack { display: grid; gap: 28px; align-content: start; }
 .note { margin-top: 14px; }
+.hint { margin-top: 6px; font-size: 1rem; color: #4a5560; }
+.places a.place { display: inline; color: inherit; text-decoration: underline; text-decoration-color: rgba(35, 31, 32, .3); text-underline-offset: 3px; }
+.places a.place::before { content: ""; display: inline-block; width: .62em; height: .62em; margin-right: .45em; border-radius: 50% 50% 50% 0; transform: rotate(-45deg) translateY(-1px); background: var(--red); }
+.places a.place:hover { text-decoration-color: currentColor; }
+.places a.place[aria-current] { font-weight: 700; text-decoration-color: var(--red); }
+.map { margin-top: 24px; }
+.map iframe { display: block; width: 100%; height: 360px; border: 0; border-radius: 14px; background: #dfe6ec; }
+.map .bigger { display: inline-block; margin-top: 8px; font-size: .95rem; text-underline-offset: 3px; }
+.map-open .dino { display: none; }
 .dino { position: absolute; width: 150px; right: 44px; bottom: 14px; }
 @media (min-width: 761px) { .libraries h2 { padding-right: 190px; } }
 

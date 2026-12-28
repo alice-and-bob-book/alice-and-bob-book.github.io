@@ -7,7 +7,7 @@
 <title>Alice e Bob em: uma aventura quântica</title>
 <meta name="description" content="A hora da história acaba de ficar um pouco mais quântica! Este livro ilustrado dá vida à magia do teorema de Bell para futuros cientistas.">
 <link rel="icon" type="image/svg+xml" href="../assets/art/rocket.svg">
-<link rel="stylesheet" href="../assets/style.css?v=cd0e4caf">
+<link rel="stylesheet" href="../assets/style.css?v=f67592db">
 </head>
 <body>
 
@@ -86,35 +86,40 @@
     <img class="planet big" src="../assets/art/planet-big.svg" alt="">
     <div class="box">
       <h2>Bibliotecas públicas e centros culturais onde você encontra o livro em português</h2>
-      <!-- LIBRARIES. To add one, copy a <li>...</li> line. To add a city, copy a whole <div>...</div> block. -->
+      <!-- LIBRARIES. To add one, copy a <li>...</li> line and change the name and the two coordinates (latitude, longitude: right-click the place on openstreetmap.org and choose "Show address" to see them; they appear three times). To add a city, copy a whole <div>...</div> block. -->
+      <p class="hint">Clique em um nome para ver o local no mapa.</p>
       <div class="places">
         <div>
           <h3>São Paulo (SP)</h3>
           <ul>
-            <li>Biblioteca Pública Paulo Sérgio Duarte Milliet</li>
-            <li>Biblioteca Pública Hans Christian Andersen</li>
-            <li>Biblioteca Pública Municipal Clarice Lispector</li>
-            <li>Biblioteca Mário Schenberg</li>
-            <li>Casa de Cultura Municipal Freguesia do Ó - Salvador Ligabue</li>
-            <li>Biblioteca Thales Castanho de Andrade</li>
-            <li>CCSP</li>
-            <li>CEU Freguesia do Ó</li>
+            <li><a class="place" href="https://www.openstreetmap.org/?mlat=-23.55272&amp;mlon=-46.57268#map=17/-23.55272/-46.57268" data-lat="-23.55272" data-lon="-46.57268">Biblioteca Pública Paulo Sérgio Duarte Milliet</a></li>
+            <li><a class="place" href="https://www.openstreetmap.org/?mlat=-23.53610&amp;mlon=-46.57250#map=17/-23.53610/-46.57250" data-lat="-23.53610" data-lon="-46.57250">Biblioteca Pública Hans Christian Andersen</a></li>
+            <li><a class="place" href="https://www.openstreetmap.org/?mlat=-23.53540&amp;mlon=-46.70109#map=17/-23.53540/-46.70109" data-lat="-23.53540" data-lon="-46.70109">Biblioteca Pública Municipal Clarice Lispector</a></li>
+            <li><a class="place" href="https://www.openstreetmap.org/?mlat=-23.52647&amp;mlon=-46.70038#map=17/-23.52647/-46.70038" data-lat="-23.52647" data-lon="-46.70038">Biblioteca Mário Schenberg</a></li>
+            <li><a class="place" href="https://www.openstreetmap.org/?mlat=-23.50192&amp;mlon=-46.69955#map=17/-23.50192/-46.69955" data-lat="-23.50192" data-lon="-46.69955">Casa de Cultura Municipal Freguesia do Ó - Salvador Ligabue</a></li>
+            <li><a class="place" href="https://www.openstreetmap.org/?mlat=-23.48626&amp;mlon=-46.70100#map=17/-23.48626/-46.70100" data-lat="-23.48626" data-lon="-46.70100">Biblioteca Thales Castanho de Andrade</a></li>
+            <li><a class="place" href="https://www.openstreetmap.org/?mlat=-23.57154&amp;mlon=-46.64001#map=17/-23.57154/-46.64001" data-lat="-23.57154" data-lon="-46.64001">CCSP</a></li>
+            <li><a class="place" href="https://www.openstreetmap.org/?mlat=-23.48309&amp;mlon=-46.69433#map=17/-23.48309/-46.69433" data-lat="-23.48309" data-lon="-46.69433">CEU Freguesia do Ó</a></li>
           </ul>
         </div>
         <div class="stack">
           <div>
             <h3>Natal (RN)</h3>
             <ul>
-              <li>Biblioteca Estadual Câmara Cascudo</li>
+              <li><a class="place" href="https://www.openstreetmap.org/?mlat=-5.78483&amp;mlon=-35.19765#map=17/-5.78483/-35.19765" data-lat="-5.78483" data-lon="-35.19765">Biblioteca Estadual Câmara Cascudo</a></li>
             </ul>
           </div>
           <div>
             <h3>Brasília (DF)</h3>
             <ul>
-              <li>Biblioteca Infantil 104/304</li>
+              <li><a class="place" href="https://www.openstreetmap.org/?mlat=-15.80748&amp;mlon=-47.89540#map=17/-15.80748/-47.89540" data-lat="-15.80748" data-lon="-47.89540">Biblioteca Infantil 104/304</a></li>
             </ul>
           </div>
         </div>
+      </div>
+      <div class="map" hidden>
+        <iframe title="Mapa"></iframe>
+        <a class="bigger" target="_blank" rel="noopener">Abrir no OpenStreetMap ↗</a>
       </div>
       <img class="dino" src="../assets/art/dino.svg" alt="">
     </div>
@@ -126,5 +131,6 @@
 </footer>
 
 <script src="../assets/reader.js?v=e8afd42f"></script>
+<script src="../assets/places.js"></script>
 </body>
 </html>
