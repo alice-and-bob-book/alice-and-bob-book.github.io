@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><!-- asks search engines not to list the page; remove when the site is announced -->
+<title>Alice and Bob’s Quantum Adventure</title>
+<link rel="icon" type="image/svg+xml" href="assets/art/rocket.svg">
+<link rel="stylesheet" href="assets/style.css">
+<!-- The front door of the site: sends each visitor to the page in their browser's language, or to English. -->
+<script>
+  var pages = { en: "en", pt: "pt-br", zh: "zh", es: "es", fr: "fr", it: "it", ru: "ru", pl: "pl" };
+  var wanted = (navigator.languages || [navigator.language || "en"]).map(function (l) { return pages[l.slice(0, 2).toLowerCase()]; }).filter(Boolean)[0];
+  location.replace((wanted || "en") + "/index.html");
+</script>
+</head>
+<body>
+<ul>
+  <li><a href="en/index.html" lang="en">English</a></li>
+  <li><a href="pt-br/index.html" lang="pt-BR">Português (Brasil)</a></li>
+  <li><a href="zh/index.html" lang="zh-Hans">中文</a></li>
+  <li><a href="es/index.html" lang="es">Español</a></li>
+  <li><a href="fr/index.html" lang="fr">Français</a></li>
+  <li><a href="it/index.html" lang="it">Italiano</a></li>
+  <li><a href="ru/index.html" lang="ru">Русский</a></li>
+  <li><a href="pl/index.html" lang="pl">Polski</a></li>
+</ul>
+</body>
+</html>

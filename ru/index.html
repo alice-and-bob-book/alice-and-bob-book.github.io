@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><!-- asks search engines not to list the page; remove when the site is announced -->
+<title>Алиса и Боб: квантовое приключение</title>
+<meta name="description" content="Время сказок стало чуточку более квантовым! Эта книжка с картинками знакомит будущих учёных с волшебством теоремы Белла.">
+<link rel="icon" type="image/svg+xml" href="../assets/art/rocket.svg">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<!-- The title, credits and 'about the authors' come from the printed book. DRAFT TRANSLATION, needs checking by a native speaker: the introduction, headings and buttons. -->
+<body>
+
+<nav class="flags" aria-label="Языки">
+    <ul>
+      <li><a href="../en/index.html" lang="en" title="English"><img src="../assets/flags/en.svg" alt="English" width="33" height="22"></a></li>
+      <li><a href="../pt-br/index.html" lang="pt-BR" title="Português (Brasil)"><img src="../assets/flags/pt-br.svg" alt="Português (Brasil)" width="33" height="22"></a></li>
+      <li><a href="../zh/index.html" lang="zh-Hans" title="中文"><img src="../assets/flags/zh.svg" alt="中文" width="33" height="22"></a></li>
+      <li><a href="../es/index.html" lang="es" title="Español"><img src="../assets/flags/es.svg" alt="Español" width="33" height="22"></a></li>
+      <li><a href="../fr/index.html" lang="fr" title="Français"><img src="../assets/flags/fr.svg" alt="Français" width="33" height="22"></a></li>
+      <li><a href="../it/index.html" lang="it" title="Italiano"><img src="../assets/flags/it.svg" alt="Italiano" width="33" height="22"></a></li>
+      <li><a href="../ru/index.html" lang="ru" title="Русский" aria-current="page"><img src="../assets/flags/ru.svg" alt="Русский" width="33" height="22"></a></li>
+      <li><a href="../pl/index.html" lang="pl" title="Polski"><img src="../assets/flags/pl.svg" alt="Polski" width="33" height="22"></a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+  <img class="planet ring" src="../assets/art/planet-ring.svg" alt="">
+  <div class="hero-inner">
+    <img class="rocket" src="../assets/art/rocket.svg" alt="" width="640" height="516">
+    <div>
+      <h1><span class="small">Алиса и Боб:</span> <span class="big">квантовое приключение</span></h1>
+      <p class="credits">Книга Марины Масиел Ансанелли и Илэ Инь<br>Иллюстрации — Ник Скелхорн</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <!-- INTRODUCTION -->
+    <div class="box intro">
+      <p>Время сказок стало чуточку более квантовым! Эта книжка с картинками знакомит будущих учёных с волшебством теоремы Белла.</p>
+      <p>Книга прекрасно подходит и для чтения вместе с родителями, и для уроков в начальной школе: она передаёт чудо квантовой механики и дух научного любопытства.</p>
+    </div>
+
+    <!-- ABOUT THE AUTHORS -->
+    <div class="box authors">
+      <img src="../assets/authors.jpg" alt="Марина Масиел Ансанелли и Илэ Инь" width="740" height="724">
+      <div>
+        <h2>Об авторах</h2>
+        <p>Марина Масиел Ансанелли выросла в Сан-Паулу, а Илэ Инь — в Нинбо, в Китае. Марина любит динозавров, а Илэ обожает скалолазание. Обе они — аспирантки по основаниям квантовой механики в Институте теоретической физики «Периметр» в Канаде. Они рады поделиться тем энтузиазмом, который побудил их стать учёными.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap">
+    <img class="planet stripes" src="../assets/art/planet-stripes.svg" alt="">
+    <h2>Читать книгу</h2>
+    <!-- THE BOOK. The PDF is next to this file; the reader shows the images in the "pages" folder.
+         data-pages = number of images; data-spreads = which ones are two-page spreads. -->
+    <div class="reader" data-pages="18" data-spreads="3-15" data-label="Страница">
+      <div class="stage"><div class="leaf"><img src="pages/01.jpg" alt="Страница 1"></div></div>
+      <div class="bar">
+        <button class="icon prev" type="button" aria-label="Предыдущая страница" title="Предыдущая страница"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+        <span class="count" aria-live="polite">1 / 18</span>
+        <button class="icon next" type="button" aria-label="Следующая страница" title="Следующая страница"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+        <button class="icon plain full" type="button" aria-label="Во весь экран" title="Во весь экран" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+        <a class="button yellow" href="alisa-i-bob-kvantovoe-priklyuchenie.pdf" download>Скачать PDF</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap buy">
+    <div class="box">
+      <h2>Где купить печатный экземпляр на русском языке</h2>
+      <!-- BUYING LINK. When you have it, replace the whole <span> line below with:
+           <a class="button" href="https://PASTE-THE-LINK-HERE">TEXT OF THE BUTTON</a> -->
+      <span class="button soon">Ссылка скоро появится</span>
+    </div>
+  </section>
+
+  <!-- LIBRARIES: hidden until the book is in a public library in this language.
+       To show it again, write the list as in en/index.html and remove these comment lines and the "END OF HIDDEN PART" line.
+  <section class="wrap libraries">
+    <img class="planet big" src="../assets/art/planet-big.svg" alt="">
+    <div class="box">
+      <h2>Публичные библиотеки и культурные центры, где можно найти книгу на русском языке</h2>
+      <p class="note">Список скоро появится здесь.</p>
+    </div>
+  </section>
+  END OF HIDDEN PART -->
+</main>
+
+<footer>
+  <p>Книга создана в <a href="https://perimeterinstitute.ca/news/alice-and-bobs-quantum-adventure-free-downloadable-picture-book">Институте теоретической физики «Периметр»</a>.</p>
+</footer>
+
+<script src="../assets/reader.js"></script>
+</body>
+</html>
